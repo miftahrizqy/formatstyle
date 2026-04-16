@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0">
+  
+  <info>
+    <title>Custom Numbered Style (Clean Radiology-like)</title>
+    <id>http://www.zotero.org/styles/custom-numbered-clean</id>
+  </info>
+
+  <!-- Citation (in-text) -->
+  <citation collapse="citation-number">
+    <layout delimiter=",">
+      <text variable="citation-number"/>
+    </layout>
+  </citation>
+
+  <!-- Bibliography -->
+  <bibliography>
+    <layout suffix=".">
+
+      <!-- Number -->
+      <text variable="citation-number" suffix=". "/>
+
+      <!-- Authors -->
+      <names variable="author" et-al-min="4" et-al-use-first="3">
+        <name initialize-with="." delimiter=", "/>
+        <et-al term="et-al"/>
+      </names>
+      <text value=", "/>
+
+      <!-- Journal -->
+      <text variable="container-title" font-style="italic"/>
+      <text value=" "/>
+
+      <!-- Volume -->
+      <text variable="volume" font-weight="bold"/>
+      <text value=" "/>
+
+      <!-- Year -->
+      <date variable="issued">
+        <date-part name="year" prefix="(" suffix=")"/>
+      </date>
+      <text value=" "/>
+
+      <!-- Pages -->
+      <text variable="page"/>
+
+    </layout>
+  </bibliography>
+
+</style>
